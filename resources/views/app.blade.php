@@ -25,9 +25,11 @@
         </style>
 
         <meta name="theme-color" content="#162d4d">
+        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+        <link rel="icon" type="image/png" href="/favicon-48x48.png" sizes="48x48">
         <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-        <link rel="icon" href="/favicon.ico" sizes="32x32">
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+        <link rel="shortcut icon" href="/favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
         @fonts
 
